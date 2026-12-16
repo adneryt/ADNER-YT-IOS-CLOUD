@@ -1,0 +1,83 @@
+[
+  {
+    "id": "head-adneryt-prueba-01",
+    "name": "Avatar cabeza HEAD",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "head",
+    "package": {
+      "schemaVersion": 1,
+      "id": "head-adneryt-prueba-01",
+      "name": "Avatar cabeza HEAD",
+      "kind": "avatar",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "files": [
+        {
+          "source": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "target": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46096,
+          "sha256": "ac51afb501404b92878ea68da73fd86b36c8f0cec13150294b51930d4c21078f",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-head-adneryt-prueba-01/0-payload.bin"
+        }
+      ],
+      "targetZone": "head"
+    }
+  },
+  {
+    "id": "neck-rojos-al-pecho",
+    "name": "Avatar cuello NECK",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "neck",
+    "package": {
+      "schemaVersion": 1,
+      "id": "neck-rojos-al-pecho",
+      "name": "Avatar cuello NECK",
+      "kind": "avatar",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "files": [
+        {
+          "source": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "target": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46096,
+          "sha256": "f9327731cc1e40d01a8d895f216e433b7c8935a82008d8614b4f0675fde82ee4",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-neck-rojos-al-pecho/0-payload.bin"
+        }
+      ],
+      "targetZone": "neck"
+    }
+  },
+  {
+    "id": "avatar-pecho-v480",
+    "name": "Avatar pecho CHEST",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "chest",
+    "package": {
+      "schemaVersion": 1,
+      "id": "avatar-pecho-v480",
+      "name": "Avatar pecho CHEST",
+      "kind": "avatar",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "files": [
+        {
+          "source": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "target": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46096,
+          "sha256": "cf79bef5ae821943e60377a9b180f2b6485911f3f8017d902de90ad3daafaa04",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-avatar-pecho-v480/0-payload.bin"
+        }
+      ],
+      "targetZone": "chest"
+    }
+  }
+]
