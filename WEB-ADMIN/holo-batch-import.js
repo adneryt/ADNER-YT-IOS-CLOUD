@@ -42,15 +42,16 @@
       stillAuthorized();
       status.textContent = 'Vinculando al canal de la IPA…';
       const result = await sdk.runTransaction(publicRef, current => {
-        if (!current?.payload) return;
-        const manifest = JSON.parse(current.payload);
+        const channel = current ?? before; // RTDB may call the first updater with an empty local cache.
+        if (!channel?.payload) return;
+        const manifest = JSON.parse(channel.payload);
         if (manifest.status !== 'active' || !Array.isArray(manifest.items)) return;
         const items = manifest.items.filter(x => !ids.includes(x.id)).concat(batch.map(item => ({...item,enabled:true})));
         if (items.length > 50) throw Error('El canal supera 50 recursos.');
         manifest.items = items;manifest.publishedAt = new Date().toISOString();
         const payload = JSON.stringify(manifest);
         if (payload.length > 900000) throw Error('El canal supera el tamaño permitido.');
-        return {...current,payload,itemCount:items.length,updatedAt:manifest.publishedAt};
+        return {...channel,payload,itemCount:items.length,updatedAt:manifest.publishedAt};
       });
       if (!result.committed) throw Error('No se publicó el canal. Los registros preparados pueden reintentarse.');
       for (const record of records) {
