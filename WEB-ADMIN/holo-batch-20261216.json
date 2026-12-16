@@ -1,0 +1,177 @@
+[
+  {
+    "id": "holo-ondas-celeste-azul",
+    "name": "HOLO Ondas celeste azul",
+    "enabled": true,
+    "type": "hologram",
+    "package": {
+      "schemaVersion": 1,
+      "id": "holo-ondas-celeste-azul",
+      "name": "HOLO Ondas celeste azul",
+      "kind": "hologram",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Optional/ios",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "mode": "replace",
+          "role": "fileinfo",
+          "size": 134129,
+          "sha256": "ccb2edf7de1f5380b890272b20f8aa9adf68c50900f5fca0b94909a87fc21ee4",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-celeste-azul/0-payload.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "mode": "add",
+          "role": "shader",
+          "size": 1444638,
+          "sha256": "ab0ac03bc92e1a0cfa35b090e5fdde52d251446f0c0ea35ce131bbb82de6812b",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-celeste-azul/2-payload.bin"
+        }
+      ],
+      "protectedShader": "gameassetbundles/shaders.eDjuzR1ocvtcFd~2BTzimtXF99jqU~3D"
+    }
+  },
+  {
+    "id": "holo-ondas-moradas-fuccia",
+    "name": "HOLO Ondas morado fucsia",
+    "enabled": true,
+    "type": "hologram",
+    "package": {
+      "schemaVersion": 1,
+      "id": "holo-ondas-moradas-fuccia",
+      "name": "HOLO Ondas morado fucsia",
+      "kind": "hologram",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Optional/ios",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "mode": "replace",
+          "role": "fileinfo",
+          "size": 134129,
+          "sha256": "e3229a2f55cb1d3ba18f7de981c185fd70af8b826e14fb8cd14dddc4db759a8d",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-moradas-fuccia/0-payload.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "mode": "add",
+          "role": "shader",
+          "size": 1444644,
+          "sha256": "74277b753e8f9a3b4508bc9b5ef0c7496e7bab09b5a1106fc9bae9ec6a3da2b8",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-moradas-fuccia/2-payload.bin"
+        }
+      ],
+      "protectedShader": "gameassetbundles/shaders.eDjuzR1ocvtcFd~2BTzimtXF99jqU~3D"
+    }
+  },
+  {
+    "id": "holo-ondas-rojo-dorado",
+    "name": "HOLO Ondas rojo dorado",
+    "enabled": true,
+    "type": "hologram",
+    "package": {
+      "schemaVersion": 1,
+      "id": "holo-ondas-rojo-dorado",
+      "name": "HOLO Ondas rojo dorado",
+      "kind": "hologram",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Optional/ios",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "mode": "replace",
+          "role": "fileinfo",
+          "size": 134129,
+          "sha256": "3dd6e10208bb3903767accc4436c80ea16ab5bd9a90315c071d28ef8c4ec1458",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-rojo-dorado/0-payload.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "mode": "add",
+          "role": "shader",
+          "size": 1444666,
+          "sha256": "aafd4de32230b4b28720be6a019e0a7f84c769d4594005c0c2181a252e989aa7",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-ondas-rojo-dorado/2-payload.bin"
+        }
+      ],
+      "protectedShader": "gameassetbundles/shaders.eDjuzR1ocvtcFd~2BTzimtXF99jqU~3D"
+    }
+  },
+  {
+    "id": "holo-video1-blanco-negro",
+    "name": "HOLO Video 1 blanco negro",
+    "enabled": true,
+    "type": "hologram",
+    "package": {
+      "schemaVersion": 1,
+      "id": "holo-video1-blanco-negro",
+      "name": "HOLO Video 1 blanco negro",
+      "kind": "hologram",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Optional/ios",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "mode": "replace",
+          "role": "fileinfo",
+          "size": 134129,
+          "sha256": "80fd75d1ed2a1e2e56151de7ac06667eae0b6684f6a9cc64609016b23f6a776c",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-video1-blanco-negro/0-payload.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "mode": "add",
+          "role": "shader",
+          "size": 1444605,
+          "sha256": "8bcc89b3ccf03c9358dd039b589770937bf121cd22813b581799fd5c4fcd0eb6",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-video1-blanco-negro/2-payload.bin"
+        }
+      ],
+      "protectedShader": "gameassetbundles/shaders.eDjuzR1ocvtcFd~2BTzimtXF99jqU~3D"
+    }
+  },
+  {
+    "id": "holo-video2-verde-negro",
+    "name": "HOLO Video 2 verde negro",
+    "enabled": true,
+    "type": "hologram",
+    "package": {
+      "schemaVersion": 1,
+      "id": "holo-video2-verde-negro",
+      "name": "HOLO Video 2 verde negro",
+      "kind": "hologram",
+      "game": "com.dts.freefiremax",
+      "base": "Documents/contentcache/Optional/ios",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "mode": "replace",
+          "role": "fileinfo",
+          "size": 134129,
+          "sha256": "e3229a2f55cb1d3ba18f7de981c185fd70af8b826e14fb8cd14dddc4db759a8d",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-video2-verde-negro/0-payload.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "mode": "add",
+          "role": "shader",
+          "size": 1444644,
+          "sha256": "15e01c4adbe7c2f96e9aa858cc564fb4c8971dc3ae5bb8a6a9993088d638a2fc",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-import-20261216-holo-video2-verde-negro/2-payload.bin"
+        }
+      ],
+      "protectedShader": "gameassetbundles/shaders.eDjuzR1ocvtcFd~2BTzimtXF99jqU~3D"
+    }
+  }
+]
