@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ffnormal-holo-celeste-azul-ab0ac03bc9",
+    "name": "FF NORMAL HOLO CELESTE AZUL",
+    "type": "package",
+    "enabled": true,
+    "package": {
+      "schemaVersion": 1,
+      "id": "ffnormal-holo-celeste-azul-ab0ac03bc9",
+      "name": "FF NORMAL HOLO CELESTE AZUL",
+      "kind": "hologram",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Optional/ios",
+      "protectedShader": "gameassetbundles/shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "role": "fileinfo",
+          "mode": "replace",
+          "size": 134129,
+          "sha256": "ccb2edf7de1f5380b890272b20f8aa9adf68c50900f5fca0b94909a87fc21ee4",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/celeste_azul-fileinfo.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "role": "shader",
+          "mode": "add",
+          "size": 1444638,
+          "sha256": "ab0ac03bc92e1a0cfa35b090e5fdde52d251446f0c0ea35ce131bbb82de6812b",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/celeste_azul-shader.bin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ffnormal-holo-morado-74277b753e",
+    "name": "FF NORMAL HOLO MORADO",
+    "type": "package",
+    "enabled": true,
+    "package": {
+      "schemaVersion": 1,
+      "id": "ffnormal-holo-morado-74277b753e",
+      "name": "FF NORMAL HOLO MORADO",
+      "kind": "hologram",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Optional/ios",
+      "protectedShader": "gameassetbundles/shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "role": "fileinfo",
+          "mode": "replace",
+          "size": 134129,
+          "sha256": "e3229a2f55cb1d3ba18f7de981c185fd70af8b826e14fb8cd14dddc4db759a8d",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/morado-fileinfo.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "role": "shader",
+          "mode": "add",
+          "size": 1444644,
+          "sha256": "74277b753e8f9a3b4508bc9b5ef0c7496e7bab09b5a1106fc9bae9ec6a3da2b8",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/morado-shader.bin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ffnormal-holo-rojo-aafd4de322",
+    "name": "FF NORMAL HOLO ROJO",
+    "type": "package",
+    "enabled": true,
+    "package": {
+      "schemaVersion": 1,
+      "id": "ffnormal-holo-rojo-aafd4de322",
+      "name": "FF NORMAL HOLO ROJO",
+      "kind": "hologram",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Optional/ios",
+      "protectedShader": "gameassetbundles/shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "files": [
+        {
+          "source": "fileinfo",
+          "target": "fileinfo",
+          "role": "fileinfo",
+          "mode": "replace",
+          "size": 134129,
+          "sha256": "3dd6e10208bb3903767accc4436c80ea16ab5bd9a90315c071d28ef8c4ec1458",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/rojo-fileinfo.bin"
+        },
+        {
+          "source": "shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "target": "gameassetbundles/shaders.ADNERYT~2FBMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+          "role": "shader",
+          "mode": "add",
+          "size": 1444666,
+          "sha256": "aafd4de32230b4b28720be6a019e0a7f84c769d4594005c0c2181a252e989aa7",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ffnormal-holo-20261219/rojo-shader.bin"
+        }
+      ]
+    }
+  }
+]
