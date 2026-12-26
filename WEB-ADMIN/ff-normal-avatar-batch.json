@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ff-normal-avatar-head",
+    "name": "Free Fire normal · Avatar cabeza HEAD",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "head",
+    "package": {
+      "schemaVersion": 1,
+      "id": "ff-normal-avatar-head",
+      "name": "Free Fire normal · Avatar cabeza HEAD",
+      "kind": "avatar",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "targetZone": "head",
+      "files": [
+        {
+          "source": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "target": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46192,
+          "sha256": "c39b76677ebb3e65aaa5173799d4ae4ed61daa226fe9754bae5c078053c6cd80",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ff-normal-avatar-head-c39b76677ebb/0-payload.bin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff-normal-avatar-neck",
+    "name": "Free Fire normal · Avatar cuello NECK",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "neck",
+    "package": {
+      "schemaVersion": 1,
+      "id": "ff-normal-avatar-neck",
+      "name": "Free Fire normal · Avatar cuello NECK",
+      "kind": "avatar",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "targetZone": "neck",
+      "files": [
+        {
+          "source": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "target": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46192,
+          "sha256": "f93f36c2d9c38041c8d5d0c0a9354778136f45b91c1008557621e903bc9f5b46",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ff-normal-avatar-neck-f93f36c2d9c3/0-payload.bin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff-normal-avatar-chest",
+    "name": "Free Fire normal · Avatar pecho CHEST",
+    "enabled": true,
+    "type": "avatar",
+    "targetZone": "chest",
+    "package": {
+      "schemaVersion": 1,
+      "id": "ff-normal-avatar-chest",
+      "name": "Free Fire normal · Avatar pecho CHEST",
+      "kind": "avatar",
+      "game": "com.dts.freefireth",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
+      "targetZone": "chest",
+      "files": [
+        {
+          "source": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "target": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
+          "mode": "replace",
+          "role": "avatar",
+          "size": 46192,
+          "sha256": "4d3465c4589ebb4386e15f4fc0ce351a47c629722e2735fe11f15d6791e0e080",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ff-normal-avatar-chest-4d3465c4589e/0-payload.bin"
+        }
+      ]
+    }
+  }
+]
