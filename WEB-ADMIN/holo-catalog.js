@@ -46,7 +46,8 @@
     const a=authorized(),{sdk,db}=a.state,user=a.state.user;
     const catalog=(await sdk.get(sdk.ref(db,root+'/catalog'))).val()||{};
     const key='before-holo-vip-'+Date.now();
-    await sdk.set(sdk.ref(db,root+'/catalogBackups/'+key),{catalog,createdAt:new Date().toISOString()});
+    const channel=(await sdk.get(sdk.ref(db,root+'/public/production'))).val();
+    await sdk.set(sdk.ref(db,root+'/history/'+key),{action:'Respaldo antes de limpiar hologramas',detail:'Catálogo y canal conservados para restauración',catalog,channel,createdAt:new Date().toISOString()});
     if(a.state.user!==user)throw Error('La sesión cambió.');
     const changes={};
     for(const [id,item] of Object.entries(catalog))if(isHolo(item)&&id!==vip.id){
