@@ -26,7 +26,7 @@ $('package-import-release').onclick=async()=>{
   const plan=P.validate({...snapshot.plan,files},true),record={name:plan.name||plan.id,type:plan.kind,description:'Paquete '+plan.kind+' · '+plan.game+' · archivos vinculados',routeId:'route-packages',enabled:false,url:'',filename:plan.id+'.json',size:files.reduce((n,f)=>n+f.size,0),mime:'application/vnd.adner.package+json',sha256:'',package:plan,updatedAt:new Date().toISOString()};
   await a.state.sdk.set(a.state.sdk.ref(a.state.db,'ADNER_IOS_CLOUD/catalog/'+plan.id),record);
   const old=a.state.items.find(x=>x.id===plan.id);if(old)Object.assign(old,record);else a.state.items.push({id:plan.id,...record});a.render();
-  status.textContent='Paquete importado DESACTIVADO. Actívalo y pulsa Publicar versión para enviarlo a la IPA.';
+  if(plan.kind==='hologram'){await window.ADNERHoloCatalog.publish({id:plan.id,...record});status.textContent='Holograma validado y publicado automáticamente en la IPA.';}else status.textContent='Paquete importado DESACTIVADO. Actívalo y pulsa Publicar versión para enviarlo a la IPA.';
  }catch(e){status.textContent='No se pudo importar: '+e.message}finally{$('package-import-release').disabled=false}
 };
 $('package-zip').onchange=()=>{prepared=null;$('package-upload').disabled=true;$('package-check').textContent='Archivo cambiado. Pulsa Validar ZIP.'};
@@ -53,7 +53,8 @@ $('package-upload').onclick=async()=>{
   const record={name:plan.name||plan.id,type:plan.kind,description:'Paquete '+plan.kind+' · '+plan.game+' · archivos vinculados',routeId:'route-packages',enabled:false,url:'',filename:plan.id+'.json',size:files.reduce((n,f)=>n+f.size,0),mime:'application/vnd.adner.package+json',sha256:'',package:plan,updatedAt:new Date().toISOString()};
   await a.state.sdk.set(a.state.sdk.ref(a.state.db,'ADNER_IOS_CLOUD/catalog/'+plan.id),record);recordSaved=true;
   const old=a.state.items.find(x=>x.id===plan.id);if(old)Object.assign(old,record);else a.state.items.push({id:plan.id,...record});
-  await a.history('Paquete subido a GitHub',plan.id+' · '+plan.files.length+' archivos');a.render();$('package-message').textContent='Release subido y paquete guardado DESACTIVADO. Actívalo y pulsa Publicar versión para enviarlo a la IPA.';
+  if(plan.kind==='hologram')await window.ADNERHoloCatalog.publish({id:plan.id,...record});
+  await a.history('Paquete subido a GitHub',plan.id+' · '+plan.files.length+' archivos');a.render();$('package-message').textContent=plan.kind==='hologram'?'Holograma validado, subido y publicado automáticamente en la IPA.':'Release subido y paquete guardado DESACTIVADO. Actívalo y pulsa Publicar versión para enviarlo a la IPA.';
  }catch(e){let cleanup='';if(releaseId&&!recordSaved){try{await request('/releases/'+releaseId,{method:'DELETE'})}catch{cleanup=' El Release parcial no se pudo retirar; revísalo en GitHub.'}}$('package-message').textContent='No se completó la operación al '+stage+': '+e.message+cleanup+(e instanceof TypeError?' Puede ser un bloqueo de red o CORS. Usa Importar archivos ya publicados.':'');
  }finally{$('package-token').value='';$('package-upload').disabled=!prepared;$('package-validate').disabled=false;$('package-zip').disabled=false}
 };
