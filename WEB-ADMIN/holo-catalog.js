@@ -45,6 +45,7 @@
   async function clean() {
     const a=authorized(),{sdk,db}=a.state,user=a.state.user;
     const catalog=(await sdk.get(sdk.ref(db,root+'/catalog'))).val()||{};
+    const keep=catalog[vip.id]?.package?{id:vip.id,...catalog[vip.id]}:vip;
     const key='before-holo-vip-'+Date.now();
     const channel=(await sdk.get(sdk.ref(db,root+'/public/production'))).val();
     await sdk.set(sdk.ref(db,root+'/history/'+key),{action:'Respaldo antes de limpiar hologramas',detail:'Catálogo y canal conservados para restauración',catalog,channel,createdAt:new Date().toISOString()});
@@ -53,21 +54,21 @@
     for(const [id,item] of Object.entries(catalog))if(isHolo(item)&&id!==vip.id){
       changes['catalog/'+id+'/enabled']=false;changes['catalog/'+id+'/archived']=true;
     }
-    changes['catalog/'+vip.id]={...vip,archived:false,updatedAt:new Date().toISOString()};
+    changes['catalog/'+vip.id]={...keep,archived:false,updatedAt:new Date().toISOString()};
     await sdk.update(sdk.ref(db,root),changes);
-    await channelChange(a,null,true);
+    await channelChange(a,keep.enabled&&keep.package?keep:null,true);
     for(const item of a.state.items)if(isHolo(item)&&item.id!==vip.id)Object.assign(item,{enabled:false,archived:true});
     const old=a.state.items.find(x=>x.id===vip.id);
-    if(old)Object.assign(old,vip,{archived:false});else a.state.items.push({...vip,archived:false});
+    if(old)Object.assign(old,keep,{archived:false});else a.state.items.push({...keep,archived:false});
     a.render();return key;
   }
   window.ADNERHoloCatalog={publish,clean,merge};
   const panel=document.createElement('article');panel.className='panel';
-  panel.innerHTML='<h3>Hologramas · catálogo limpio</h3><p>Retira los hologramas anteriores y conserva HOLO VIP como pendiente. Se guarda un respaldo. Los nuevos paquetes HOLO validados se publican al subirlos.</p><button id="clean-holo-catalog" type="button">Dejar solo HOLO VIP en el administrador</button><p id="clean-holo-status" role="status"></p>';
+  panel.innerHTML='<h3>Hologramas · catálogo limpio</h3><p>Retira los hologramas anteriores y conserva HOLO VIP. Se guarda un respaldo. Los nuevos paquetes HOLO validados se publican al subirlos.</p><button id="clean-holo-catalog" type="button">Dejar solo HOLO VIP en el administrador</button><p id="clean-holo-status" role="status"></p>';
   document.getElementById('view-catalog').prepend(panel);
   document.getElementById('clean-holo-catalog').onclick=async()=>{
     const b=document.getElementById('clean-holo-catalog'),s=document.getElementById('clean-holo-status');b.disabled=true;
-    try{await clean();s.textContent='Catálogo actualizado: anteriores archivados con respaldo. Solo HOLO VIP en el administrador, pendiente de adaptación; no activable todavía.';}
+    try{await clean();s.textContent='Catálogo actualizado: anteriores archivados con respaldo. Solo HOLO VIP en el administrador. Su estado de publicación se conserva.';}
     catch(e){s.textContent='No se completó: '+e.message;}finally{b.disabled=false;}
   };
 })();

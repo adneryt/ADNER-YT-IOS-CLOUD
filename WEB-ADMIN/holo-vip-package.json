@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "holo-vip",
+  "name": "HOLO VIP",
+  "kind": "hologram",
+  "game": "com.dts.freefireth",
+  "delivery": "shader-only",
+  "base": "Documents/contentcache/Optional/ios",
+  "files": [
+    {
+      "source": "shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "target": "gameassetbundles/shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "mode": "replace",
+      "role": "shader",
+      "originalSource": "originals/shaders.BMhRmCsrcU9ZiRDgeggTMr1deoc~3D",
+      "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-holo-vip-c3e904c634a9/0-payload.bin",
+      "size": 1650997,
+      "sha256": "c3e904c634a94f00416845ec79ade206065a9bac1560fba1ee93ccabde1dba9e",
+      "baseline": {
+        "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-holo-vip-c3e904c634a9/1-original.bin",
+        "size": 1650997,
+        "sha256": "b27deed858979e5611f0f2d75137f1affe65a02157431a4ecaf5350f472cf23b"
+      }
+    }
+  ]
+}
