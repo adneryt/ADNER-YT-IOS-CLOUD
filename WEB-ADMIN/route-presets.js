@@ -32,15 +32,16 @@ function checkPreset(plan,key,game){
 async function prepare(file,{preset:key,game='com.dts.freefireth',items=[],packages=root.ADNERPackages}={}){
  const preset=presets[key],P=packages;assert(preset&&games.includes(game)&&P,'Selecciona un destino y un juego válidos');
  assert(file&&file.size>0&&file.size<=P.maxTotal,'Archivo vacío o demasiado grande');
- const contents=new Map();let entries=[];
+ const contents=new Map(),warnings=[];let entries=[];
  if(/\.zip$/i.test(file.name)){
-  entries=await P.listZip(file);
-  if(entries.some(e=>e.path==='adner-package.json')){
-   const prepared=await P.prepareZip(file);checkPreset(prepared.plan,key,game);return prepared;
-  }
-  let total=0;for(const e of entries.filter(e=>!e.directory&&!e.path.startsWith('__MACOSX/'))){
+  entries=await P.listZip(file,true);
+  if(entries.some(e=>basename(e.path)==='adner-package.json'))warnings.push('Se regeneró el manifiesto anterior con el juego y destino seleccionados. Comprueba el archivo y su compatibilidad antes de activar.');
+  let total=0;for(const e of entries.filter(e=>!e.directory&&!e.path.split('/').includes('__MACOSX')&&basename(e.path)!=='adner-package.json')){
    total+=e.size;assert(total<=P.maxTotal,'Paquete demasiado grande');
-   assert(contents.size<32,'Demasiados archivos en el ZIP');contents.set(e.path,await P.unzip(file,e));
+   const original=e.path.split('/').slice(0,-1).some(part=>/^(original|originals)$/i.test(part));
+   const source=(original?'originals/':'')+basename(e.path);
+   assert(P.safePath(source),'Nombre de recurso no válido');assert(!contents.has(source),'Archivos duplicados con el mismo nombre');
+   assert(contents.size<32,'Demasiados archivos en el ZIP');contents.set(source,await P.unzip(file,e));
   }
  }else{
   assert(P.safePath(file.name)&&!file.name.includes('/'),'Nombre de archivo no válido');
@@ -68,7 +69,7 @@ async function prepare(file,{preset:key,game='com.dts.freefireth',items=[],packa
   assert(hash.toLowerCase()!==baseline.sha256.toLowerCase(),'El archivo es el original, no un holograma modificado');
   plan.delivery='shader-only';plan.files.push({source,target,role:'shader',mode:'replace',size:bytes.length,sha256:hash,baseline,...(originalSource?{originalSource}:{})});
  }
- checkPreset(plan,key,game);P.validate(plan);return{plan,contents};
+ checkPreset(plan,key,game);P.validate(plan);return{plan,contents,warnings};
 }
 const api={presets,prepare,checkPreset,baselineFor};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ADNERRoutes=api;

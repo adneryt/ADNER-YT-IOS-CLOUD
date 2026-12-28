@@ -7,10 +7,10 @@ function zip(entries){const locals=[],central=[];let offset=0;for(const [name,by
 const options=preset=>({preset,game,packages:P});
 (async()=>{
  for(const zone of ['head','neck','chest']){const r=await R.prepare(file(name,enc.encode(zone)),options(zone));assert.equal(r.plan.targetZone,zone);assert.equal(r.plan.base,R.presets.head.base);assert.equal(r.plan.game,game);assert.equal(r.plan.files[0].target,name);assert.deepEqual(r.contents.get(name),enc.encode(zone));}
- const nested=await R.prepare(zip([['avatar/'+name,'payload']]),options('head'));assert.equal(nested.plan.files[0].target,name);
+ const nested=await R.prepare(zip([['AIMBOT CABEZA/'+name,'payload'],['AIMBOT CABEZA/adner-package.json',JSON.stringify({game:'com.dts.freefiremax',targetZone:'neck'})]]),options('head'));assert.equal(nested.plan.files[0].target,name);assert.equal(nested.plan.files[0].source,name);assert.equal(nested.plan.game,game);assert.equal(nested.plan.targetZone,'head');assert.equal(nested.warnings.length,1);
  await assert.rejects(()=>R.prepare(file(shader,enc.encode('mod')),options('head')),/assetindexer/);
  await assert.rejects(()=>R.prepare(file(shader,enc.encode('mod')),options('hologram')),/original verificado/);
- await assert.rejects(()=>R.prepare(zip([[name,'one'],['other/'+name,'two']]),options('head')),/únicamente/);
+ await assert.rejects(()=>R.prepare(zip([[name,'one'],['other/'+name,'two']]),options('head')),/duplicados/);
  await assert.rejects(()=>R.prepare(zip([['../'+name,'payload']]),options('head')),/Ruta ZIP/);
  const r=await R.prepare(zip([[shader,'modified'],['originals/'+shader,'original']]),options('hologram'));
  assert.equal(r.plan.delivery,'shader-only');assert.equal(r.plan.files[0].target,'gameassetbundles/'+shader);assert.equal(r.plan.files[0].originalSource,'originals/'+shader);assert.notEqual(r.plan.files[0].baseline.sha256,r.plan.files[0].sha256);
