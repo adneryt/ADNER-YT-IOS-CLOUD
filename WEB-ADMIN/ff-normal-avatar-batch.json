@@ -27,19 +27,19 @@
     }
   },
   {
-    "id": "ff-normal-avatar-neck",
+    "id": "ff-normal-avatar-neck-3315b0247299",
     "name": "Free Fire normal · Avatar cuello NECK",
-    "enabled": true,
     "type": "avatar",
     "targetZone": "neck",
+    "enabled": true,
     "package": {
       "schemaVersion": 1,
-      "id": "ff-normal-avatar-neck",
+      "id": "ff-normal-avatar-neck-3315b0247299",
       "name": "Free Fire normal · Avatar cuello NECK",
       "kind": "avatar",
       "game": "com.dts.freefireth",
-      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
       "targetZone": "neck",
+      "base": "Documents/contentcache/Compulsory/ios/gameassetbundles/avatar",
       "files": [
         {
           "source": "assetindexer.dPZCmLmuumo4oaLW5H6oNbHz1EI~3D",
@@ -47,8 +47,8 @@
           "mode": "replace",
           "role": "avatar",
           "size": 46192,
-          "sha256": "f93f36c2d9c38041c8d5d0c0a9354778136f45b91c1008557621e903bc9f5b46",
-          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ff-normal-avatar-neck-f93f36c2d9c3/0-payload.bin"
+          "sha256": "3315b0247299f9fb279aabe0650f195d1f76b513b0dfec466f0860053d032306",
+          "url": "https://github.com/adneryt/ADNER-YT-IOS-CLOUD/releases/download/adner-ff-normal-avatar-neck-3315b0247299/0-payload.bin"
         }
       ]
     }
